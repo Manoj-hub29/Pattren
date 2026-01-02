@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\Pattren\PattrenApp\bin\Debug\net10.0\pattrenApp.exe
+C:\Users\ASUS\Desktop\Pattren\PattrenApp\bin\Debug\net10.0\pattrenApp.deps.json
+C:\Users\ASUS\Desktop\Pattren\PattrenApp\bin\Debug\net10.0\pattrenApp.runtimeconfig.json
+C:\Users\ASUS\Desktop\Pattren\PattrenApp\bin\Debug\net10.0\pattrenApp.dll
+C:\Users\ASUS\Desktop\Pattren\PattrenApp\bin\Debug\net10.0\pattrenApp.pdb
+C:\Users\ASUS\Desktop\Pattren\PattrenApp\obj\Debug\net10.0\pattrenApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\Pattren\PattrenApp\obj\Debug\net10.0\pattrenApp.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\Pattren\PattrenApp\obj\Debug\net10.0\pattrenApp.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\Pattren\PattrenApp\obj\Debug\net10.0\pattrenApp.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\Pattren\PattrenApp\obj\Debug\net10.0\pattrenApp.dll
+C:\Users\ASUS\Desktop\Pattren\PattrenApp\obj\Debug\net10.0\refint\pattrenApp.dll
+C:\Users\ASUS\Desktop\Pattren\PattrenApp\obj\Debug\net10.0\pattrenApp.pdb
+C:\Users\ASUS\Desktop\Pattren\PattrenApp\obj\Debug\net10.0\pattrenApp.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\Pattren\PattrenApp\obj\Debug\net10.0\ref\pattrenApp.dll
